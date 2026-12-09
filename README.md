@@ -8,6 +8,8 @@
 
 **[Kaggle - Python Certification]https://www.kaggle.com/learn/certification/guvengokhan/python**
 
+**[freeCodeCamp - Python Certification]https://www.freecodecamp.org/certification/gokhanguven/python-v9**
+
 **[freeCodeCamp - Data Analysis with Python Certification]https://www.freecodecamp.org/certification/gokhanguven/data-analysis-with-python-v7**
 
 **[freeCodeCamp - Relational Database Certification]https://www.freecodecamp.org/certification/gokhanguven/relational-databases-v9**

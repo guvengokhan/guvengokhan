@@ -1,9 +1,10 @@
 ## Hi there, I'm Gökhan
 
-Data Scientist focused on **Global Trade & Supply Chain Analytics**, **Natural Language Processing**, **LLM Data Pipelines**, and **Financial / Macroeconomic Time-Series Analysis**.
+Building data pipelines and analytical models for global trade, maritime logistics, financial markets, and NLP using Python and SQL.
+
 
 ### What I Work On
-* **Turkish NLP & LLMs:** Building end-to-end sentiment analysis pipelines with BERT and automated preprocessing workflows for large-scale Turkish text corpora.
+* **NLP & LLMs:** Building end-to-end sentiment analysis pipelines with BERT and automated preprocessing workflows for large-scale Turkish text corpora.
 * **Financial Analytics:** Developing automated ETL, multi-currency normalization, and statistical anomaly detection pipelines for ERP data.
 * **Macroeconomic Modeling:** Analyzing long-term inflation, interest rates, and FX dynamics across Türkiye and European markets.
 

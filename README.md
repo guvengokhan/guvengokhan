@@ -1,18 +1,39 @@
-## Hi there 👋
+## Hi there, I'm Gökhan
 
-**[Kaggle - Time Series Certification]https://www.kaggle.com/learn/certification/guvengokhan/time-series**
+Data Scientist & NLP Practitioner focused on **Turkish Natural Language Processing**, **LLM Data Pipelines**, and **Financial / Macroeconomic Time-Series Analysis**.
 
-**[Kaggle - Data Visualization Certification]https://www.kaggle.com/learn/certification/guvengokhan/data-visualization**
+### What I Work On
+* **Turkish NLP & LLMs:** Building end-to-end sentiment analysis pipelines with BERT and automated preprocessing workflows for large-scale Turkish text corpora.
+* **Financial Analytics:** Developing automated ETL, multi-currency normalization, and statistical anomaly detection pipelines for ERP data.
+* **Macroeconomic Modeling:** Analyzing long-term inflation, interest rates, and FX dynamics across Türkiye and European markets.
 
-**[Kaggle - Pandas Certification]https://www.kaggle.com/learn/certification/guvengokhan/pandas**
+### Tech Stack & Tools
+* **Languages:** Python, SQL
+* **Data & ML:** Pandas, NumPy, SciPy, Scikit-learn, Jupyter
+* **NLP & Deep Learning:** Hugging Face Transformers, BERT, Tokenization & Corpus Cleaning
+* **Visualization:** Matplotlib, Seaborn
 
-**[Kaggle - Python Certification]https://www.kaggle.com/learn/certification/guvengokhan/python**
+---
 
-**[freeCodeCamp - Python Certification]https://www.freecodecamp.org/certification/gokhanguven/python-v9**
+### Certifications
 
-**[freeCodeCamp - Data Analysis with Python Certification]https://www.freecodecamp.org/certification/gokhanguven/data-analysis-with-python-v7**
+#### Kaggle
+* [Time Series Certification](https://www.kaggle.com/learn/certification/guvengokhan/time-series)
+* [Data Visualization Certification](https://www.kaggle.com/learn/certification/guvengokhan/data-visualization)
+* [Pandas Certification](https://www.kaggle.com/learn/certification/guvengokhan/pandas)
+* [Python Certification](https://www.kaggle.com/learn/certification/guvengokhan/python)
 
-**[freeCodeCamp - Relational Database Certification]https://www.freecodecamp.org/certification/gokhanguven/relational-databases-v9**
+#### freeCodeCamp
+* [Python Certification](https://www.freecodecamp.org/certification/gokhanguven/python-v9)
+* [Data Analysis with Python Certification](https://www.freecodecamp.org/certification/gokhanguven/data-analysis-with-python-v7)
+* [Relational Database Certification](https://www.freecodecamp.org/certification/gokhanguven/relational-databases-v9)
+
+---
+
+### Connect
+* **Kaggle:** [kaggle.com/guvengokhan](https://kaggle.com)
+* **freeCodeCamp:** [freecodecamp.org/gokhanguven](https://freecodecamp.org)
+
 
 <!--
 **guvengokhan/guvengokhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

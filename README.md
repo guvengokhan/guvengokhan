@@ -1,6 +1,6 @@
 ## Hi there, I'm Gökhan
 
-Data Scientist & NLP Practitioner focused on **Turkish Natural Language Processing**, **LLM Data Pipelines**, and **Financial / Macroeconomic Time-Series Analysis**.
+Data Scientist focused on **Global Trade & Supply Chain Analytics**, **Natural Language Processing**, **LLM Data Pipelines**, and **Financial / Macroeconomic Time-Series Analysis**.
 
 ### What I Work On
 * **Turkish NLP & LLMs:** Building end-to-end sentiment analysis pipelines with BERT and automated preprocessing workflows for large-scale Turkish text corpora.

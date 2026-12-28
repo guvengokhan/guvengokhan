@@ -4,6 +4,7 @@ Building data pipelines and analytical models for global trade, maritime logisti
 
 
 ### What I Work On
+* **Global Trade & Supply Chain Analytics:** Engineering automated time-series pipelines to detect maritime freight shocks, model commodity price pass-through, and analyze cross-country trade balances using FRED and World Bank data.
 * **NLP & LLMs:** Building end-to-end sentiment analysis pipelines with BERT and automated preprocessing workflows for large-scale Turkish text corpora.
 * **Financial Analytics:** Developing automated ETL, multi-currency normalization, and statistical anomaly detection pipelines for ERP data.
 * **Macroeconomic Modeling:** Analyzing long-term inflation, interest rates, and FX dynamics across Türkiye and European markets.
